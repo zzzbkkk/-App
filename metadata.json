@@ -1,0 +1,6 @@
+{
+  "name": "平板支撑训练",
+  "description": "一款专为零基础和轻度健身用户设计的极简主义 iOS 风格平板支撑训练 App。帮助您轻松记录训练状态，养成健康习惯。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
